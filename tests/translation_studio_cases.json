@@ -1,0 +1,27 @@
+{
+ "about": "Small synthetic dataset written by hand for this project. Labels say what a human translator would want. It checks behaviour; it is not a benchmark.",
+ "memory": [
+  "Your invoice is ready.", "Refunds arrive within 5 days.", "Contact support if you need help.", "How do I cancel my subscription?",
+  "Your password must have at least 8 characters.", "We could not process your payment.", "The payment was successful.",
+  "Choose a delivery date.", "Your order has been shipped.", "Click the link below to confirm your email address."],
+ "matches": [
+  {"query": "Your invoice is ready.", "expect": 0}, {"query": "Your invoice is now ready.", "expect": 0}, {"query": "your invoice is ready", "expect": 0},
+  {"query": "Refunds arrive within 10 days.", "expect": 1}, {"query": "A refund arrives within 5 days.", "expect": 1},
+  {"query": "Contact our support team if you need help.", "expect": 2}, {"query": "How can I cancel my subscription?", "expect": 3},
+  {"query": "How can I end my monthly plan?", "expect": 3}, {"query": "Your password must have at least 12 characters.", "expect": 4},
+  {"query": "We were not able to process your payment.", "expect": 5}, {"query": "The payment was unsuccessful.", "expect": null},
+  {"query": "Your order has been cancelled.", "expect": null}, {"query": "Choose a delivery address.", "expect": null},
+  {"query": "Click the link below to confirm your phone number.", "expect": 9}, {"query": "Our office is closed on public holidays.", "expect": null},
+  {"query": "Your order was shipped.", "expect": 8}, {"query": "Select a date for delivery.", "expect": 7}, {"query": "Enter your name.", "expect": null}],
+ "glossary": "source,target,forbidden\ninvoice,factura,recibo\nrefund,reembolso,devolución\ncredit card,tarjeta de crédito,\ncard,tarjeta,carta\nbooking,reserva,\nchoice,elección,\nshipping,envío,\n",
+ "terms": [
+  {"source": "Your invoice", "target": "Su factura", "ok": true}, {"source": "Two invoices", "target": "Dos facturas", "ok": true},
+  {"source": "Your invoice", "target": "Su recibo", "ok": false}, {"source": "Your invoices", "target": "Sus recibos", "ok": false},
+  {"source": "Refund sent", "target": "Reembolso enviado", "ok": true}, {"source": "Refund sent", "target": "Devolución enviada", "ok": false},
+  {"source": "Refund sent", "target": "Dinero enviado", "ok": false}, {"source": "Add a credit card", "target": "Añada una tarjeta de crédito", "ok": true},
+  {"source": "Add a credit card", "target": "Añada una tarjeta", "ok": false}, {"source": "Add credit cards", "target": "Añada tarjetas de crédito", "ok": true},
+  {"source": "Your card", "target": "Su carta", "ok": false}, {"source": "Discard changes", "target": "Descartar cambios", "ok": true},
+  {"source": "Change your booking", "target": "Cambie su reserva", "ok": true}, {"source": "Change your booking", "target": "Cambie su orden", "ok": false},
+  {"source": "Several choices", "target": "Varias elecciones", "ok": true}, {"source": "Shipping costs", "target": "Gastos de envío", "ok": true},
+  {"source": "Shipping costs", "target": "Gastos de los envíos", "ok": true}, {"source": "Your invoice", "target": "Su facturación", "ok": false}]
+}
