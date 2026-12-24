@@ -1,0 +1,12 @@
+{
+ "about": "Synthetic sample for an invented online bank. Spanish translations are hand-written examples.",
+ "project": {"name": "Sample: Northwind Pay help centre", "source_lang": "en", "target_lang": "es"},
+ "glossary": "source,target,forbidden,note\ninvoice,factura,recibo;cuenta,\nrefund,reembolso,devolución,Money returned to the customer\ncredit card,tarjeta de crédito,,\ncard,tarjeta,carta,\naccount,cuenta,,\nNorthwind Pay,Northwind Pay,,Product name; never translate\n",
+ "memory": [
+  ["You can download your invoice at any time.", "Puede descargar su factura en cualquier momento."],
+  ["Refunds arrive within 5 days.", "Los reembolsos llegan en un plazo de 5 días."],
+  ["Contact support if you need help.", "Póngase en contacto con soporte si necesita ayuda."],
+  ["Your account is now active.", "Su cuenta ya está activa."],
+  ["We will email you when the payment is complete.", "Le enviaremos un correo cuando se complete el pago."]],
+ "document": {"name": "billing-help.txt", "text": "Billing help\n\nYou can download your invoice at any time. Refunds arrive within 10 days. Contact our support team if you need help.\n\nWhat if I cannot reach my money? Remove your credit card from Northwind Pay before you close your account.\nHello {name}, your refund of 40 euros is on its way.\n"}
+}
